@@ -1,4 +1,4 @@
-{% set version = "7.3.1" %}
+{% set version = "7.5.1" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/VIM_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/VIM/VIM_{{ version }}.tar.gz
-  sha256: a8e7ece0819b811141eaef02cb8669e7724251eccc53375e9e10144010e4c549
+  sha256: 7986d1757475b657710f17709d153232e109ba81faf9ebc623b84622418c1e83
 
 build:
   number: 0
